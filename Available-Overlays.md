@@ -9,7 +9,7 @@ This is an official Google app, designed for tablets. It displays TV shows, movi
 Since Entertainment Space is only available for selected tablets, there are two options for installing it:
 
 1. Download and install the APK from [this XDA attachment](https://forum.xda-developers.com/attachments/entertainmentspace-apk.5657305/). This will not get you updates.
-2. Install the Magisk module from [this XDA attachment](https://forum.xda-developers.com/attachments/entertainmentspacemodule-zip.5657311/). This will allow you to get updates from Google Play.
+2. Install the Magisk module from [this XDA attachment](https://forum.xda-developers.com/attachments/entertainmentspacemodule-zip.5657655/), then after rebooting download and install the APK in option 1 on top. This will allow you to get updates from Google Play.
 
 **Note:** Discover Killer contains an Xposed module which improves the usability of Entertainment Space on a phone, including fixing padding and sizing of some screens. Enable it in LSposed and reboot for it to take effect.
 
